@@ -1,4 +1,4 @@
-<h2 align="center">Data Science · Machine Learning · Computer Vision</h2>
+<h2 align="center">Data Science · Machine Learning · Data Engineer </h2>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/mohsmedhassanal">LinkedIn</a> &nbsp; · &nbsp;
