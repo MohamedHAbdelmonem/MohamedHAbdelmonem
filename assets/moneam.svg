@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1240" height="388" viewBox="0 0 1240 388" role="img" aria-labelledby="title desc">
+  <title id="title">Moneam · Data Science</title>
+  <desc id="desc">Machine learning and computer vision. A flowing loop drawn with overlaid ellipses.</desc>
+  <style>
+    text { font-family: Inter, "Segoe UI", Arial, sans-serif; fill: #f5f8ff; }
+    .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+    .mint { fill: #65f4d8; }
+    .blue { fill: #aabaff; }
+    .muted { fill: #b0bfd3; }
+    .label { font-size: 24px; letter-spacing: 3px; font-weight: 600; }
+    .heavy { font-weight: 700; letter-spacing: -2px; }
+  </style>
+  <defs>
+    <linearGradient id="ink" x2="1" y2=".28">
+      <stop stop-color="#080e19"/><stop offset=".56" stop-color="#071425"/><stop offset="1" stop-color="#10142d"/>
+    </linearGradient>
+    <radialGradient id="haze">
+      <stop stop-color="#1b83be" stop-opacity=".23"/><stop offset="1" stop-color="#1e4375" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1.25" fill="#809ec5" opacity=".26"/>
+    </pattern>
+    <linearGradient id="mist">
+      <stop stop-color="white" stop-opacity="0"/><stop offset=".48" stop-color="white"/>
+    </linearGradient>
+    <mask id="fade"><rect x="500" width="740" height="388" fill="url(#mist)"/></mask>
+    <clipPath id="edge"><rect width="1240" height="388" rx="28"/></clipPath>
+    <path id="orbit" d="M-320 4C-322-58-155-91 0-91S320-60 320 4 160 88 0 88-318 60-320 4Z"/>
+    <style>
+      @keyframes float { 0%,100% { transform: translateY(-3px) rotate(-10deg) } 50% { transform: translateY(5px) rotate(-5deg) } }
+      @keyframes fly { to { stroke-dashoffset: -1400 } }
+      @keyframes turn { to { transform: rotate(180deg) } }
+      @media (prefers-reduced-motion: no-preference) {
+        .structure { animation: float 10s ease-in-out infinite }
+        .ray { animation: fly 21s linear infinite }
+        .star { animation: turn 30s linear infinite }
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="1240" height="388" fill="url(#ink)"/>
+    <rect x="500" width="740" height="388" fill="url(#dots)" mask="url(#fade)"/>
+    <ellipse cx="923" cy="170" rx="410" ry="330" fill="url(#haze)"/>
+    <g transform="translate(948 201) scale(.89)">
+      <g transform="rotate(-21)" fill="none">
+        <use xlink:href="#orbit" stroke="#5c88bb" stroke-opacity=".45" stroke-dasharray="3 7"/>
+        <use xlink:href="#orbit" class="ray" stroke="#87eae8" stroke-dasharray="2 80 18 600" stroke-width="3.5" stroke-linecap="round"/>
+      </g>
+      <g class="structure" fill="none" stroke-width="1.85" transform="rotate(-9)">
+      <ellipse rx="57.48" ry="17.74" transform="translate(-26.75 -89.14) rotate(262.75)" stroke="rgb(52,189,253)" stroke-opacity="0.42"/>
+      <ellipse rx="55.16" ry="18.4" transform="translate(-33.78 -85.84) rotate(263.25)" stroke="rgb(51,192,251)" stroke-opacity="0.42"/>
+      <ellipse rx="59.84" ry="17.02" transform="translate(-19.7 -92.38) rotate(262.26)" stroke="rgb(52,187,255)" stroke-opacity="0.42"/>
+      <ellipse rx="52.93" ry="18.99" transform="translate(-40.81 -82.49) rotate(263.73)" stroke="rgb(51,194,249)" stroke-opacity="0.42"/>
+      <ellipse rx="62.19" ry="16.24" transform="translate(-12.59 -95.53) rotate(261.8)" stroke="rgb(56,185,255)" stroke-opacity="0.42"/>
+      <ellipse rx="50.84" ry="19.53" transform="translate(-47.88 -79.11) rotate(264.15)" stroke="rgb(51,196,247)" stroke-opacity="0.43"/>
+      <ellipse rx="64.48" ry="15.39" transform="translate(-5.38 -98.58) rotate(261.4)" stroke="rgb(60,183,255)" stroke-opacity="0.43"/>
+      <ellipse rx="48.93" ry="20.04" transform="translate(-55 -75.69) rotate(264.5)" stroke="rgb(51,199,245)" stroke-opacity="0.43"/>
+      <ellipse rx="66.66" ry="14.51" transform="translate(1.94 -101.48) rotate(261.08)" stroke="rgb(64,181,255)" stroke-opacity="0.43"/>
+      <ellipse rx="47.25" ry="20.54" transform="translate(-62.18 -72.24) rotate(264.74)" stroke="rgb(50,201,243)" stroke-opacity="0.44"/>
+      <ellipse rx="68.7" ry="13.6" transform="translate(9.43 -104.21) rotate(260.88)" stroke="rgb(68,179,255)" stroke-opacity="0.44"/>
+      <ellipse rx="45.84" ry="21.06" transform="translate(-69.43 -68.76) rotate(264.85)" stroke="rgb(50,204,240)" stroke-opacity="0.44"/>
+      <ellipse rx="70.56" ry="12.7" transform="translate(17.1 -106.74) rotate(260.82)" stroke="rgb(72,177,255)" stroke-opacity="0.45"/>
+      <ellipse rx="44.75" ry="21.62" transform="translate(-76.74 -65.25) rotate(264.81)" stroke="rgb(50,206,238)" stroke-opacity="0.45"/>
+      <ellipse rx="72.2" ry="11.82" transform="translate(24.96 -109.01) rotate(260.92)" stroke="rgb(76,175,255)" stroke-opacity="0.46"/>
+      <ellipse rx="44" ry="22.27" transform="translate(-84.1 -61.7) rotate(264.58)" stroke="rgb(50,209,236)" stroke-opacity="0.46"/>
+      <ellipse rx="73.59" ry="10.98" transform="translate(33.04 -110.98) rotate(261.21)" stroke="rgb(80,173,255)" stroke-opacity="0.47"/>
+      <ellipse rx="43.62" ry="23.04" transform="translate(-91.49 -58.11) rotate(264.16)" stroke="rgb(49,211,234)" stroke-opacity="0.47"/>
+      <ellipse rx="74.72" ry="10.23" transform="translate(41.34 -112.61) rotate(261.71)" stroke="rgb(85,170,255)" stroke-opacity="0.48"/>
+      <ellipse rx="43.63" ry="23.94" transform="translate(-98.86 -54.47) rotate(263.51)" stroke="rgb(49,214,232)" stroke-opacity="0.49"/>
+      <ellipse rx="75.58" ry="9.57" transform="translate(49.84 -113.86) rotate(262.43)" stroke="rgb(89,168,255)" stroke-opacity="0.5"/>
+      <ellipse rx="44.04" ry="25.01" transform="translate(-106.17 -50.78) rotate(262.63)" stroke="rgb(49,216,230)" stroke-opacity="0.5"/>
+      <ellipse rx="76.15" ry="9.03" transform="translate(58.52 -114.69) rotate(263.39)" stroke="rgb(94,166,255)" stroke-opacity="0.51"/>
+      <ellipse rx="44.86" ry="26.26" transform="translate(-113.38 -47.04) rotate(261.5)" stroke="rgb(48,219,228)" stroke-opacity="0.51"/>
+      <ellipse rx="76.42" ry="8.63" transform="translate(67.36 -115.04) rotate(264.62)" stroke="rgb(99,163,255)" stroke-opacity="0.52"/>
+      <ellipse rx="46.08" ry="27.7" transform="translate(-120.42 -43.24) rotate(260.09)" stroke="rgb(48,221,225)" stroke-opacity="0.53"/>
+      <ellipse rx="76.42" ry="8.37" transform="translate(76.32 -114.88) rotate(266.11)" stroke="rgb(104,161,255)" stroke-opacity="0.54"/>
+      <ellipse rx="47.71" ry="29.33" transform="translate(-127.24 -39.4) rotate(258.41)" stroke="rgb(48,223,223)" stroke-opacity="0.54"/>
+      <ellipse rx="52.13" ry="17.38" transform="translate(22.21 95.29) rotate(83.25)" stroke="rgb(75,175,255)" stroke-opacity="0.55"/>
+      <ellipse rx="55.34" ry="19.85" transform="translate(30.97 97.03) rotate(83.73)" stroke="rgb(79,173,255)" stroke-opacity="0.55"/>
+      <ellipse rx="49.07" ry="15.15" transform="translate(13.33 93.2) rotate(82.75)" stroke="rgb(70,178,255)" stroke-opacity="0.55"/>
+      <ellipse rx="58.63" ry="22.52" transform="translate(39.53 98.42) rotate(84.15)" stroke="rgb(84,171,255)" stroke-opacity="0.55"/>
+      <ellipse rx="46.22" ry="13.15" transform="translate(4.39 90.77) rotate(82.26)" stroke="rgb(65,180,255)" stroke-opacity="0.55"/>
+      <ellipse rx="76.15" ry="8.26" transform="translate(85.35 -114.19) rotate(267.89)" stroke="rgb(109,158,255)" stroke-opacity="0.55"/>
+      <ellipse rx="61.96" ry="25.37" transform="translate(47.85 99.45) rotate(84.5)" stroke="rgb(88,168,255)" stroke-opacity="0.56"/>
+      <ellipse rx="43.62" ry="11.39" transform="translate(-4.55 88.02) rotate(81.8)" stroke="rgb(60,183,255)" stroke-opacity="0.56"/>
+      <ellipse rx="49.71" ry="31.14" transform="translate(-133.77 -35.53) rotate(256.44)" stroke="rgb(48,226,222)" stroke-opacity="0.56"/>
+      <ellipse rx="65.27" ry="28.37" transform="translate(55.87 100.12) rotate(84.74)" stroke="rgb(93,166,255)" stroke-opacity="0.56"/>
+      <ellipse rx="41.33" ry="9.87" transform="translate(-13.42 84.97) rotate(81.4)" stroke="rgb(56,185,255)" stroke-opacity="0.56"/>
+      <ellipse rx="68.48" ry="31.45" transform="translate(63.58 100.45) rotate(84.85)" stroke="rgb(97,164,255)" stroke-opacity="0.57"/>
+      <ellipse rx="39.4" ry="8.58" transform="translate(-22.14 81.67) rotate(81.08)" stroke="rgb(52,188,254)" stroke-opacity="0.57"/>
+      <ellipse rx="75.62" ry="8.31" transform="translate(94.38 -112.92) rotate(269.96)" stroke="rgb(113,156,255)" stroke-opacity="0.57"/>
+      <ellipse rx="71.57" ry="34.58" transform="translate(70.92 100.43) rotate(84.81)" stroke="rgb(101,162,255)" stroke-opacity="0.57"/>
+      <ellipse rx="37.85" ry="7.5" transform="translate(-30.65 78.13) rotate(80.88)" stroke="rgb(52,191,252)" stroke-opacity="0.57"/>
+      <ellipse rx="52.07" ry="33.11" transform="translate(-139.95 -31.63) rotate(254.17)" stroke="rgb(47,228,220)" stroke-opacity="0.58"/>
+      <ellipse rx="74.46" ry="37.7" transform="translate(77.89 100.09) rotate(84.58)" stroke="rgb(105,160,255)" stroke-opacity="0.58"/>
+      <ellipse rx="36.74" ry="6.61" transform="translate(-38.9 74.4) rotate(80.82)" stroke="rgb(51,193,249)" stroke-opacity="0.58"/>
+      <ellipse rx="74.86" ry="8.51" transform="translate(103.35 -111.07) rotate(272.32)" stroke="rgb(118,153,255)" stroke-opacity="0.59"/>
+      <ellipse rx="77.13" ry="40.74" transform="translate(84.49 99.44) rotate(84.16)" stroke="rgb(108,159,255)" stroke-opacity="0.59"/>
+      <ellipse rx="36.07" ry="5.9" transform="translate(-46.81 70.52) rotate(80.92)" stroke="rgb(51,196,247)" stroke-opacity="0.59"/>
+      <ellipse rx="54.74" ry="35.21" transform="translate(-145.71 -27.71) rotate(251.61)" stroke="rgb(47,230,218)" stroke-opacity="0.59"/>
+      <ellipse rx="79.52" ry="43.64" transform="translate(90.71 98.49) rotate(83.51)" stroke="rgb(111,157,255)" stroke-opacity="0.6"/>
+      <ellipse rx="35.88" ry="5.36" transform="translate(-54.36 66.55) rotate(81.21)" stroke="rgb(51,199,245)" stroke-opacity="0.6"/>
+      <ellipse rx="73.91" ry="8.85" transform="translate(112.2 -108.62) rotate(274.98)" stroke="rgb(123,151,255)" stroke-opacity="0.6"/>
+      <ellipse rx="81.61" ry="46.35" transform="translate(96.58 97.25) rotate(82.63)" stroke="rgb(115,155,255)" stroke-opacity="0.61"/>
+      <ellipse rx="36.17" ry="4.95" transform="translate(-61.51 62.52) rotate(81.71)" stroke="rgb(50,201,243)" stroke-opacity="0.61"/>
+      <ellipse rx="57.71" ry="37.4" transform="translate(-151 -23.81) rotate(248.75)" stroke="rgb(47,231,216)" stroke-opacity="0.61"/>
+      <ellipse rx="83.36" ry="48.8" transform="translate(102.1 95.74) rotate(81.5)" stroke="rgb(117,154,255)" stroke-opacity="0.62"/>
+      <ellipse rx="72.78" ry="9.33" transform="translate(120.83 -105.57) rotate(277.94)" stroke="rgb(128,149,255)" stroke-opacity="0.62"/>
+      <ellipse rx="36.94" ry="4.68" transform="translate(-68.22 58.5) rotate(82.43)" stroke="rgb(50,203,241)" stroke-opacity="0.62"/>
+      <ellipse rx="84.76" ry="50.95" transform="translate(107.31 93.96) rotate(80.09)" stroke="rgb(120,152,255)" stroke-opacity="0.63"/>
+      <ellipse rx="60.91" ry="39.64" transform="translate(-155.76 -19.94) rotate(245.59)" stroke="rgb(47,233,215)" stroke-opacity="0.63"/>
+      <ellipse rx="38.18" ry="4.53" transform="translate(-74.49 54.52) rotate(83.39)" stroke="rgb(50,205,239)" stroke-opacity="0.63"/>
+      <ellipse rx="71.53" ry="9.93" transform="translate(129.18 -101.91) rotate(281.2)" stroke="rgb(132,146,255)" stroke-opacity="0.63"/>
+      <ellipse rx="85.79" ry="52.74" transform="translate(112.24 91.93) rotate(78.41)" stroke="rgb(123,151,255)" stroke-opacity="0.64"/>
+      <ellipse rx="39.89" ry="4.5" transform="translate(-80.3 50.65) rotate(84.62)" stroke="rgb(50,207,237)" stroke-opacity="0.64"/>
+      <ellipse rx="64.3" ry="41.85" transform="translate(-159.95 -16.12) rotate(242.14)" stroke="rgb(47,234,214)" stroke-opacity="0.64"/>
+      <ellipse rx="86.44" ry="54.16" transform="translate(116.94 89.65) rotate(76.44)" stroke="rgb(125,150,255)" stroke-opacity="0.65"/>
+      <ellipse rx="70.18" ry="10.63" transform="translate(137.16 -97.67) rotate(284.74)" stroke="rgb(136,144,255)" stroke-opacity="0.65"/>
+      <ellipse rx="42.04" ry="4.6" transform="translate(-85.68 46.91) rotate(86.11)" stroke="rgb(49,209,236)" stroke-opacity="0.65"/>
+      <ellipse rx="67.82" ry="44" transform="translate(-163.52 -12.39) rotate(238.4)" stroke="rgb(46,236,213)" stroke-opacity="0.66"/>
+      <ellipse rx="86.73" ry="55.16" transform="translate(121.44 87.12) rotate(74.17)" stroke="rgb(128,148,255)" stroke-opacity="0.66"/>
+      <ellipse rx="68.79" ry="11.43" transform="translate(144.7 -92.86) rotate(288.58)" stroke="rgb(140,142,255)" stroke-opacity="0.67"/>
+      <ellipse rx="44.6" ry="4.84" transform="translate(-90.63 43.36) rotate(87.89)" stroke="rgb(49,211,234)" stroke-opacity="0.67"/>
+      <ellipse rx="86.65" ry="55.74" transform="translate(125.78 84.34) rotate(71.61)" stroke="rgb(130,147,255)" stroke-opacity="0.67"/>
+      <ellipse rx="71.42" ry="46.01" transform="translate(-166.44 -8.77) rotate(234.39)" stroke="rgb(46,237,212)" stroke-opacity="0.68"/>
+      <ellipse rx="47.53" ry="5.22" transform="translate(-95.19 40.03) rotate(89.96)" stroke="rgb(49,212,233)" stroke-opacity="0.68"/>
+      <ellipse rx="67.38" ry="12.32" transform="translate(151.72 -87.51) rotate(292.68)" stroke="rgb(144,140,255)" stroke-opacity="0.68"/>
+      <ellipse rx="86.23" ry="55.89" transform="translate(129.99 81.3) rotate(68.75)" stroke="rgb(132,146,255)" stroke-opacity="0.69"/>
+      <ellipse rx="75.04" ry="47.83" transform="translate(-168.71 -5.28) rotate(230.11)" stroke="rgb(46,237,211)" stroke-opacity="0.69"/>
+      <ellipse rx="50.78" ry="5.77" transform="translate(-99.39 36.95) rotate(92.32)" stroke="rgb(49,214,232)" stroke-opacity="0.69"/>
+      <ellipse rx="66.01" ry="13.28" transform="translate(158.17 -81.65) rotate(297.05)" stroke="rgb(148,138,255)" stroke-opacity="0.7"/>
+      <ellipse rx="85.48" ry="55.63" transform="translate(134.12 78) rotate(65.59)" stroke="rgb(135,145,255)" stroke-opacity="0.7"/>
+      <ellipse rx="54.31" ry="6.5" transform="translate(-103.28 34.15) rotate(94.98)" stroke="rgb(49,215,230)" stroke-opacity="0.71"/>
+      <ellipse rx="78.62" ry="49.39" transform="translate(-170.31 -1.97) rotate(225.57)" stroke="rgb(46,238,211)" stroke-opacity="0.71"/>
+      <ellipse rx="84.44" ry="54.96" transform="translate(138.19 74.43) rotate(62.14)" stroke="rgb(137,144,255)" stroke-opacity="0.71"/>
+      <ellipse rx="64.72" ry="14.3" transform="translate(163.98 -75.35) rotate(301.66)" stroke="rgb(151,137,255)" stroke-opacity="0.71"/>
+      <ellipse rx="58.06" ry="7.44" transform="translate(-106.9 31.64) rotate(97.94)" stroke="rgb(49,216,229)" stroke-opacity="0.72"/>
+      <ellipse rx="83.13" ry="53.93" transform="translate(142.21 70.58) rotate(58.4)" stroke="rgb(139,143,255)" stroke-opacity="0.72"/>
+      <ellipse rx="82.09" ry="50.64" transform="translate(-171.24 1.15) rotate(220.81)" stroke="rgb(46,238,210)" stroke-opacity="0.72"/>
+      <ellipse rx="63.53" ry="15.4" transform="translate(169.1 -68.63) rotate(306.5)" stroke="rgb(153,135,255)" stroke-opacity="0.72"/>
+      <ellipse rx="61.96" ry="8.6" transform="translate(-110.31 29.42) rotate(101.2)" stroke="rgb(48,218,228)" stroke-opacity="0.73"/>
+      <ellipse rx="81.6" ry="52.57" transform="translate(146.21 66.43) rotate(54.39)" stroke="rgb(141,142,255)" stroke-opacity="0.73"/>
+      <ellipse rx="62.5" ry="16.55" transform="translate(173.49 -61.57) rotate(311.55)" stroke="rgb(156,134,255)" stroke-opacity="0.73"/>
+      <ellipse rx="85.39" ry="51.53" transform="translate(-171.54 4.05) rotate(215.82)" stroke="rgb(46,238,210)" stroke-opacity="0.74"/>
+      <ellipse rx="65.97" ry="9.99" transform="translate(-113.55 27.51) rotate(104.74)" stroke="rgb(48,219,227)" stroke-opacity="0.74"/>
+      <ellipse rx="79.88" ry="50.91" transform="translate(150.18 61.98) rotate(50.11)" stroke="rgb(143,141,255)" stroke-opacity="0.74"/>
+      <ellipse rx="61.65" ry="17.78" transform="translate(177.14 -54.22) rotate(316.79)" stroke="rgb(158,133,255)" stroke-opacity="0.74"/>
+      <ellipse rx="88.48" ry="52.04" transform="translate(-171.21 6.72) rotate(210.64)" stroke="rgb(46,238,210)" stroke-opacity="0.75"/>
+      <ellipse rx="78.02" ry="49.02" transform="translate(154.12 57.22) rotate(45.57)" stroke="rgb(145,140,255)" stroke-opacity="0.75"/>
+      <ellipse rx="70.01" ry="11.63" transform="translate(-116.69 25.89) rotate(108.58)" stroke="rgb(48,220,227)" stroke-opacity="0.75"/>
+      <ellipse rx="61.01" ry="19.08" transform="translate(180.02 -46.64) rotate(322.2)" stroke="rgb(159,132,255)" stroke-opacity="0.75"/>
+      <ellipse rx="76.08" ry="46.93" transform="translate(158 52.12) rotate(40.81)" stroke="rgb(147,138,255)" stroke-opacity="0.76"/>
+      <ellipse rx="91.28" ry="52.12" transform="translate(-170.31 9.13) rotate(205.29)" stroke="rgb(46,238,211)" stroke-opacity="0.76"/>
+      <ellipse rx="74.02" ry="13.53" transform="translate(-119.77 24.55) rotate(112.68)" stroke="rgb(48,221,226)" stroke-opacity="0.76"/>
+      <ellipse rx="60.6" ry="20.46" transform="translate(182.15 -38.9) rotate(327.75)" stroke="rgb(160,132,255)" stroke-opacity="0.76"/>
+      <ellipse rx="74.08" ry="44.71" transform="translate(161.81 46.7) rotate(35.82)" stroke="rgb(150,137,255)" stroke-opacity="0.77"/>
+      <ellipse rx="93.76" ry="51.76" transform="translate(-168.89 11.28) rotate(199.78)" stroke="rgb(46,237,211)" stroke-opacity="0.77"/>
+      <ellipse rx="60.45" ry="21.93" transform="translate(183.52 -31.06) rotate(333.42)" stroke="rgb(161,131,255)" stroke-opacity="0.77"/>
+      <ellipse rx="77.92" ry="15.67" transform="translate(-122.83 23.46) rotate(117.05)" stroke="rgb(48,222,225)" stroke-opacity="0.77"/>
+      <ellipse rx="72.09" ry="42.4" transform="translate(165.5 40.95) rotate(30.64)" stroke="rgb(151,136,255)" stroke-opacity="0.77"/>
+      <ellipse rx="60.56" ry="23.51" transform="translate(184.17 -23.18) rotate(339.18)" stroke="rgb(162,131,255)" stroke-opacity="0.78"/>
+      <ellipse rx="70.14" ry="40.04" transform="translate(169.02 34.87) rotate(25.29)" stroke="rgb(153,135,255)" stroke-opacity="0.78"/>
+      <ellipse rx="95.86" ry="50.97" transform="translate(-166.98 13.17) rotate(194.15)" stroke="rgb(46,237,212)" stroke-opacity="0.78"/>
+      <ellipse rx="81.67" ry="18.05" transform="translate(-125.91 22.59) rotate(121.66)" stroke="rgb(48,223,224)" stroke-opacity="0.78"/>
+      <ellipse rx="60.93" ry="25.2" transform="translate(184.12 -15.33) rotate(345.01)" stroke="rgb(161,131,255)" stroke-opacity="0.78"/>
+      <ellipse rx="68.28" ry="37.69" transform="translate(172.33 28.48) rotate(19.78)" stroke="rgb(155,135,255)" stroke-opacity="0.78"/>
+      <ellipse rx="61.58" ry="27.01" transform="translate(183.43 -7.55) rotate(350.88)" stroke="rgb(161,132,255)" stroke-opacity="0.78"/>
+      <ellipse rx="66.55" ry="35.38" transform="translate(175.36 21.77) rotate(14.15)" stroke="rgb(157,134,255)" stroke-opacity="0.79"/>
+      <ellipse rx="62.48" ry="28.94" transform="translate(182.15 0.09) rotate(356.75)" stroke="rgb(160,132,255)" stroke-opacity="0.79"/>
+      <ellipse rx="64.99" ry="33.14" transform="translate(178.05 14.79) rotate(8.41)" stroke="rgb(158,133,255)" stroke-opacity="0.79"/>
+      <ellipse rx="97.55" ry="49.74" transform="translate(-164.67 14.79) rotate(188.41)" stroke="rgb(46,236,212)" stroke-opacity="0.79"/>
+      <ellipse rx="85.2" ry="20.65" transform="translate(-129.04 21.92) rotate(126.5)" stroke="rgb(48,224,223)" stroke-opacity="0.79"/>
+      <ellipse rx="63.62" ry="30.99" transform="translate(180.34 7.55) rotate(362.6)" stroke="rgb(159,132,255)" stroke-opacity="0.79"/>
+      <ellipse rx="88.45" ry="23.42" transform="translate(-132.24 21.4) rotate(131.55)" stroke="rgb(48,225,222)" stroke-opacity="0.79"/>
+      <ellipse rx="98.8" ry="48.12" transform="translate(-162.01 16.15) rotate(182.6)" stroke="rgb(46,235,213)" stroke-opacity="0.79"/>
+      <ellipse rx="91.37" ry="26.34" transform="translate(-135.51 20.98) rotate(136.79)" stroke="rgb(48,226,221)" stroke-opacity="0.8"/>
+      <ellipse rx="99.57" ry="46.12" transform="translate(-159.06 17.28) rotate(176.75)" stroke="rgb(47,234,214)" stroke-opacity="0.8"/>
+      <ellipse rx="93.91" ry="29.36" transform="translate(-138.86 20.63) rotate(142.2)" stroke="rgb(47,227,220)" stroke-opacity="0.8"/>
+      <ellipse rx="99.85" ry="43.8" transform="translate(-155.9 18.19) rotate(170.88)" stroke="rgb(47,233,215)" stroke-opacity="0.8"/>
+      <ellipse rx="96.04" ry="32.42" transform="translate(-142.28 20.29) rotate(147.75)" stroke="rgb(47,228,219)" stroke-opacity="0.81"/>
+      <ellipse rx="99.63" ry="41.21" transform="translate(-152.59 18.91) rotate(165.01)" stroke="rgb(47,232,216)" stroke-opacity="0.81"/>
+      <ellipse rx="97.71" ry="35.46" transform="translate(-145.73 19.92) rotate(153.42)" stroke="rgb(47,230,218)" stroke-opacity="0.81"/>
+      <ellipse rx="98.92" ry="38.41" transform="translate(-149.18 19.47) rotate(159.18)" stroke="rgb(47,231,217)" stroke-opacity="0.81"/>
+      </g>
+    </g>
+    <g transform="translate(87 90)" stroke="#61efd5" stroke-width="5.6">
+      <path class="star" d="M-17 0H17M0-17V17M-12-12L12 12M-12 12 12-12"/>
+    </g>
+    <text x="122" y="100" class="mono mint" style="font-size:30px;font-weight:600;letter-spacing:5px">DATA SCIENCE</text>
+    <text x="59" y="236" style="font-size:142px;font-weight:750;letter-spacing:-6px">Moneam<tspan class="mint">.</tspan></text>
+    <text x="71" y="308" class="muted" style="font-size:32px;letter-spacing:.15px">Machine learning<tspan class="mint">  ·  </tspan>Computer vision</text>
+  </g>
+</svg>

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="608" height="218" viewBox="0 0 608 218" role="img" aria-labelledby="title desc">
+  <title id="title">AutoElite · Open repository</title>
+  <desc id="desc">Car comparison · TypeScript · JavaScript</desc>
+  <style>
+    text { font-family: Inter, "Segoe UI", Arial, sans-serif; fill: #f5f8ff; }
+    .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+    .mint { fill: #65f4d8; }
+    .blue { fill: #aabaff; }
+    .muted { fill: #b0bfd3; }
+    .label { font-size: 24px; letter-spacing: 3px; font-weight: 600; }
+    .heavy { font-weight: 700; letter-spacing: -2px; }
+  </style>
+  <rect x=".8" y=".8" width="606.4" height="216.4" rx="25" stroke="#b8aeff" stroke-opacity=".24" stroke-width="1.6" fill="#171c34"/>
+  <g stroke="#b8aeff" fill="none" stroke-linejoin="round" stroke-linecap="round" stroke-width="4" transform="translate(37 37)">
+    <path d="M2 39V23L8 16 14 3Q16 0 21 0H35Q40 0 42 3L48 16 54 23V39H2ZM9 16H47M8 25 17 28M48 25 39 28M7 39V46H15V39M41 39V46H49V39"/>
+  </g>
+  <text x="114" y="78" font-size="51" class="heavy">AutoElite</text>
+  <path d="M539 77 568 48M542 48H568V74" stroke="#b8aeff" fill="none" stroke-linecap="round" stroke-width="4.6"/>
+  <text x="39" y="137" font-size="35">Car comparison</text>
+  <text x="40" y="182" class="mono" style="fill:#b8aeff;font-size:28px">TypeScript · JavaScript</text>
+</svg>

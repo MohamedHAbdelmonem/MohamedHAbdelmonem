@@ -1,41 +1,96 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="182" viewBox="0 0 1200 182" role="img" aria-labelledby="title desc">
-  <title id="title">PixCrawler image pipeline</title>
-  <desc id="desc">Search terms lead to downloads, quality checks and a structured image dataset.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1240" height="322" viewBox="0 0 1240 322" role="img" aria-labelledby="title desc">
+  <title id="title">Featured project · PixCrawler</title>
+  <desc id="desc">An image dataset builder for computer vision, built with Python, FastAPI, Celery and Redis.</desc>
+  <style>
+    text { font-family: Inter, "Segoe UI", Arial, sans-serif; fill: #f5f8ff; }
+    .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+    .mint { fill: #65f4d8; }
+    .blue { fill: #aabaff; }
+    .muted { fill: #b0bfd3; }
+    .label { font-size: 24px; letter-spacing: 3px; font-weight: 600; }
+    .heavy { font-weight: 700; letter-spacing: -2px; }
+  </style>
   <defs>
-    <linearGradient id="wire" x2="100%" y2="0">
-      <stop stop-color="#53e1cf"/>
-      <stop offset="1" stop-color="#8ba5ff"/>
+    <linearGradient id="base" x2="1" y2=".2">
+      <stop stop-color="#0b1725"/><stop offset=".55" stop-color="#0c1b2b"/><stop offset="1" stop-color="#0b313a"/>
     </linearGradient>
-    <g id="arrow" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
-      <path d="M-62 0H62m-10 -10 10 10-10 10"/>
-      <circle cx="-66" cy="0" r="4"/>
-    </g>
+    <linearGradient id="sunset" x1=".3" y1="1" x2=".5" y2="0">
+      <stop stop-color="#ffab89"/><stop offset=".6" stop-color="#c27bc9"/><stop offset="1" stop-color="#7554b5"/>
+    </linearGradient>
+    <linearGradient id="cobalt" x2=".15" y2="1">
+      <stop stop-color="#223689"/><stop offset=".68" stop-color="#7c9ef6"/><stop offset="1" stop-color="#dec9ff"/>
+    </linearGradient>
+    <linearGradient id="alpine" x2="0" y2="1">
+      <stop stop-color="#187e9b"/><stop offset=".76" stop-color="#89faea"/><stop offset="1" stop-color="#fff1cb"/>
+    </linearGradient>
+    <linearGradient id="beam" x2="0" y2="1">
+      <stop stop-color="#59ffde" stop-opacity="0"/><stop offset="1" stop-color="#5cffd7" stop-opacity=".27"/>
+    </linearGradient>
+    <clipPath id="photo"><rect width="222" height="172" rx="12"/></clipPath>
+    <clipPath id="card"><rect width="1240" height="322" rx="26"/></clipPath>
+    <path id="tree" d="M0 0L-5 12H-2L-9 23H-4L-12 35H12L4 23H9L2 12H5Z"/>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#639faf" stroke-opacity=".25"/></pattern>
+    <style>
+      @keyframes scan { 0%, 8% {transform:translateY(-76px);opacity:0} 17% {opacity:.9} 74% {opacity:.95} 87%, 100% {transform:translateY(82px);opacity:0} }
+      @media (prefers-reduced-motion: no-preference) { .scan {animation:scan 5s ease-in-out infinite} }
+    </style>
   </defs>
-  <rect width="1200" height="182" rx="18" fill="#081321"/>
-  <path stroke="url(#wire)" stroke-width="2" opacity=".55" d="M26 181H1174"/>
-  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5">
-    <g transform="translate(150 66)" stroke="#53e1cf">
-      <circle cx="-6" cy="-5" r="24"/>
-      <path d="m12 13 18 18M-16-10H3m-19 10h10"/>
+  <g clip-path="url(#card)">
+    <rect width="1240" height="322" fill="url(#base)"/>
+    <rect x="684" width="600" height="322" fill="url(#grid)"/>
+    <g transform="translate(53 50)" fill="#5fe6d0">
+      <rect width="13" height="13" rx="3"/><rect x="17" width="13" height="13" rx="3"/>
+      <rect y="17" width="13" height="13" rx="3"/><rect x="17" y="17" width="13" height="13" rx="3" opacity=".4"/>
     </g>
-    <g transform="translate(450 66)" stroke="#53cfdc">
-      <path d="M0-29v38m-15-13L0 11 15-4M-29 9v13q0 6 6 6h46q6 0 6-6V9"/>
+    <text x="101" y="74" class="mono mint label">FEATURED PROJECT</text>
+    <text x="50" y="165" class="heavy" font-size="78">PixCrawler</text>
+    <g transform="translate(462 133)" stroke="#69eed4" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-15 14 15-16M-10-16H15V9"/>
     </g>
-    <g transform="translate(750 66)" stroke="#67b9ee">
-      <rect x="-27" y="-27" width="54" height="54" rx="11"/>
-      <path d="m-14 0 10 10 19-21"/>
+    <text x="54" y="217" font-size="33" fill="#e4eefa">Image datasets for computer vision</text>
+    <text x="55" y="274" font-size="26" class="mono muted">Python · FastAPI · Celery · Redis</text>
+    <g transform="translate(678 75) rotate(-12 111 86)">
+      <rect x="-7" y="-7" rx="17" width="236" height="186" stroke="#555a89" fill="#191e38" stroke-width="2"/>
+      <g clip-path="url(#photo)">
+        <rect width="222" height="172" fill="url(#sunset)"/>
+        <circle cx="60" cy="65" r="29" fill="#ffdeb1"/>
+        <path d="M0 99 61 78 158 113 222 67V172H0Z" fill="#ac5379"/>
+        <path d="M0 95Q55 144 125 105T222 94V172H0" fill="#613e74"/>
+        <path d="M0 163Q50 101 126 138T222 141V172H0" fill="#302a58"/>
+      </g>
     </g>
-    <g transform="translate(1050 66)" stroke="#8ba5ff">
-      <path d="M-32-14 0-29l32 15L0 1Zm0 14L0 15 32 0M-32 14 0 29l32-15"/>
+    <g transform="translate(942 74) rotate(12 111 86)">
+      <rect x="-7" y="-7" rx="17" width="236" height="186" stroke="#506883" fill="#142a45" stroke-width="2"/>
+      <g clip-path="url(#photo)">
+        <rect width="222" height="172" fill="url(#cobalt)"/>
+        <circle cx="171" cy="48" r="24" fill="#d5eaff"/>
+        <path d="M0 83 75 95 170 68 222 98V172H0" fill="#6571ba"/>
+        <path d="M0 123 110 115 222 87V172H0" fill="#384a81"/>
+        <g fill="#152b50">
+          <use xlink:href="#tree" transform="translate(157 65) scale(3)"/><use xlink:href="#tree" transform="translate(205 48) scale(3.6)"/>
+          <use xlink:href="#tree" transform="translate(187 97) scale(2)"/>
+          <path d="M0 154 222 138V172H0Z"/>
+        </g>
+      </g>
     </g>
-  </g>
-  <use href="#arrow" x="300" y="66" color="#397888"/>
-  <use href="#arrow" x="600" y="66" color="#3b6e91"/>
-  <use href="#arrow" x="900" y="66" color="#466294"/>
-  <g font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="30" text-anchor="middle" fill="#e7eff9">
-    <text x="150" y="146">Search terms</text>
-    <text x="450" y="146">Download</text>
-    <text x="750" y="146">Quality checks</text>
-    <text x="1050" y="146">Dataset</text>
+    <g transform="translate(808 70)">
+      <rect x="-9" y="-9" width="240" height="190" rx="19" fill="#0b2730" stroke="#82dfdc" stroke-width="2"/>
+      <g clip-path="url(#photo)">
+        <rect width="222" height="172" fill="url(#alpine)"/>
+        <circle cx="159" cy="52" r="28" fill="#fff2c5"/>
+        <path d="M0 95 45 56 120 107 181 73 222 110V148H0Z" fill="#55b6be"/>
+        <path d="M0 129 92 30 173 113 200 92 222 116V150H0Z" fill="#17617d"/>
+        <path d="m92 30 15 55 43 34-8-37Z" fill="#33839a"/>
+        <path d="M58 67 92 30 129 68 109 60 111 76 89 55 78 69 74 60Z" fill="#e3f9f7"/>
+        <path d="m0 87 59 29 53 6 73-16 37-23v89H0Z" fill="#083c53"/>
+        <path d="M0 127H222V172H0Z" fill="#2f969f"/>
+        <path d="M0 145 44 136 125 139 93 142 160 146 72 149 157 155 0 155Z" fill="#68cdc3"/>
+        <path d="M0 119 80 154 140 172H0ZM222 119 171 152 128 172H222Z" fill="#082835"/>
+        <g class="scan"><rect y="48" width="222" height="48" fill="url(#beam)"/><path stroke="#89ffe8" stroke-width="3" d="M0 96H222"/></g>
+      </g>
+      <path stroke="#70f5d9" stroke-width="3.2" stroke-linejoin="round" fill="none" d="M-21 6V-21H6m210 0h27V6m0 160v27h-27M6 193h-27v-27"/>
+      <circle cx="219" cy="168" r="22" fill="#68f2d2" stroke="#0b2630" stroke-width="5"/>
+      <path d="m210 168 6 6 12-13" fill="none" stroke="#092633" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
   </g>
 </svg>
