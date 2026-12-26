@@ -1,70 +1,141 @@
-![Data Science · Moneam · Python, SQL and statistics](assets/data-science.svg)
+<h2 align="center">Data Science · Machine Learning · Computer Vision</h2>
 
-[![Featured project · PixCrawler · Image datasets for computer vision · Collection and validation](assets/pixcrawler-data.svg)](https://github.com/alaamer12/PixCrawler)
+<p align="center">
+  <a href="https://www.linkedin.com/in/mohsmedhassanal">LinkedIn</a> &nbsp; · &nbsp;
+  <a href="#selected-projects">Projects</a> &nbsp; · &nbsp;
+  <a href="#training-and-certificates">Certificates</a> &nbsp; · &nbsp;
+  <a href="mailto:mohamed2005276@gmail.com">Email</a>
+</p>
 
-I helped build **[PixCrawler](https://github.com/alaamer12/PixCrawler)** to turn search terms into datasets for computer vision. I wrote the [image downloader](https://github.com/alaamer12/PixCrawler/commit/96c5041ac4ef3b387c14e3b2c86118da0dad71cb), added [data integrity tests](https://github.com/alaamer12/PixCrawler/commit/90d96e3581e034831a37da35562cddffeaec11a3) and built the [dataset API](https://github.com/alaamer12/PixCrawler/commit/b26c05aa39d1d6fa9f5ef34caca5ea6b61e2b89a).
+## Tools I use
 
-## City Pulse · Statistical analysis
+| Area | Tools & technologies |
+| --- | --- |
+| **Data science & ML** | `Python` `pandas` `NumPy` `SciPy` `scikit-learn` `XGBoost` |
+| **Computer vision** | `TensorFlow` `Keras` `FastAPI` |
+| **Analytics & BI** | `Jupyter` `Power BI` `SSIS` |
+| **Databases** | `SQL Server` `Oracle` `PL/SQL` `Supabase` |
+| **Data pipelines** | `Celery` `Redis` |
+| **Development** | `Git` `GitHub` `Java` `TypeScript` `JavaScript` |
 
-**When do NYC yellow taxi pickups peak?** I analyzed **2,786,363 trips** from January 2024. Pickups peaked at **6 pm on weekdays** and **4 pm on weekends**.
+## Selected projects
 
-![Average hourly yellow taxi pickups in January 2024, comparing 23 weekdays with 8 weekend days.](assets/city-pulse.svg)
+### [PixCrawler](https://github.com/alaamer12/PixCrawler) · [Dataset planner ↗](https://mohamedh2005.github.io/MohamedH2005/?project=pixcrawler)
 
-**Were peak-hour rides more expensive?** Average fares were **$0.65 lower** during peak hours. These averages include trips of different lengths and routes.
+PixCrawler turns search terms into image datasets. I built the downloader, validation tests and dataset API.
 
 <details>
-<summary>Explore the data and methods</summary>
+<summary>Python · Celery · Redis · Supabase · Details &amp; preview</summary>
 
-- **Data preparation** · I started with 2,964,624 records. I filtered by date, checked missing values and removed implausible trip durations, distances and speeds.
-- **Hourly demand** · I divided each hour’s pickup count by the number of days in its group, 23 weekdays or 8 weekend days.
-- **Fare comparison** · Mean fares were **$17.55** at peak times and **$18.20** off peak. I used Welch’s two-sample t-test to compare the means (t = −30.13, p < 0.001).
-- **Dimensionality reduction** · I standardized eight trip and payment variables. The first three principal components captured **82.48%** of the variance.
+Choose categories, set an image limit and download a JSON plan.
+
+<a href="https://mohamedh2005.github.io/MohamedH2005/?project=pixcrawler"><img src="previews/pixcrawler.png" width="590" alt="Open PixCrawler interactive preview"></a>
+
+[My contributions](https://github.com/alaamer12/PixCrawler/commits/main/?author=MohamedH2005)
 
 </details>
 
-## AI & machine learning
+### **Facial expression recognition** · [Model comparison ↗](https://mohamedh2005.github.io/MohamedH2005/?project=fer2013)
 
-![FER2013 · 64.26% test accuracy. Movie revenue · Test R² of 0.863 on log revenue.](assets/models.svg)
-
-**Computer vision** · I compared eight neural networks on FER2013. My CNN outperformed VGG16 by **4.16 percentage points** with **88% fewer parameters**. I built a FastAPI demo to try each model on the same photo.
-
-**[Movie revenue prediction](https://github.com/joe101-cmyk/Regression/blob/add-xgboost-notebook/notebooks/Movie_Revenue_Preprocessing_and_XGBoost.ipynb)** · I trained XGBoost on post-release data and evaluated it on **3,679 films**. Adding the release weekday lowered mean absolute error by about **$175,000** per film, even though R² barely changed.
+Compare eight models on seven expression classes. ImprovedCNN reached 64.26% test accuracy.
 
 <details>
-<summary><strong>Explore the model comparisons</strong></summary>
+<summary>TensorFlow · Keras · FastAPI · Details &amp; preview</summary>
 
-### FER2013 · Seven expression classes
+ImprovedCNN beat VGG16 by 4.16 percentage points with 88% fewer parameters.
 
-![Test accuracy across eight models. ImprovedCNN leads at 64.26%, followed by VGG16 at 60.10% and ResNet50 at 59.54%.](assets/fer2013.png)
-
-ImprovedCNN used **1.77 million** parameters. VGG16 used **14.78 million**. Both models used the same test split.
-
-### Movie revenue · Feature selection
-
-| XGBoost experiment | Test R² on log revenue | Mean absolute error in USD |
-| --- | ---: | ---: |
-| Default settings | 0.8582 | $26.95M |
-| Tuned model | 0.8636 | $26.51M |
-| Selected features | 0.8633 | $26.12M |
-| Selected features + release weekday | 0.8632 | $25.95M |
-
-I used cross-validation on the training set to select the final model. The two metrics answer different questions. R² describes the fit on the log scale, while absolute error measures the size of a miss in dollars.
-
-[Read the XGBoost notebook](https://github.com/joe101-cmyk/Regression/blob/add-xgboost-notebook/notebooks/Movie_Revenue_Preprocessing_and_XGBoost.ipynb)
+<a href="https://mohamedh2005.github.io/MohamedH2005/?project=fer2013"><img src="previews/fer2013.png" width="590" alt="Open Facial expression recognition interactive preview"></a>
 
 </details>
 
+### [Movie revenue prediction](https://github.com/joe101-cmyk/Regression) · [Experiment results ↗](https://mohamedh2005.github.io/MohamedH2005/?project=movies)
+
+Compare XGBoost results on 3,679 films using post-release data.
+
 <details>
-<summary><strong>More projects · Databases and software</strong></summary>
+<summary>Python · pandas · XGBoost · Details &amp; preview</summary>
 
-### Database projects
+Adding the release weekday cut mean absolute error by about $175,000 per film. [View notebook](https://github.com/joe101-cmyk/Regression/blob/add-xgboost-notebook/notebooks/Movie_Revenue_Preprocessing_and_XGBoost.ipynb)
 
-- **University Performance** · I combined seven datasets in SQL Server using SSIS. The Power BI report connects assessment scores with activity on the learning platform.
-- **Student Records** · I built a Python portal with five access roles, restricted SQL views and encrypted student records.
-- **Library Management** · I used Oracle PL/SQL to track loans and late fees, then tested how a lock in one session can delay a transaction in another.
-
-### Software projects
-
-<a href="https://github.com/MohamedH2005/Smart-Cart"><img src="assets/smartcart.svg" width="49%" alt="SmartCart · Java Swing inventory, sales and reporting app"></a>&nbsp;<a href="https://github.com/MohamedH2005/AUTO-BL3A2L"><img src="assets/autoelite.svg" width="49%" alt="AutoElite · Compare vehicles, estimate payments and book test drives"></a>
+<a href="https://mohamedh2005.github.io/MohamedH2005/?project=movies"><img src="previews/movies.png" width="590" alt="Open Movie revenue prediction interactive preview"></a>
 
 </details>
+
+### **City Pulse** · [Taxi dashboard ↗](https://mohamedh2005.github.io/MohamedH2005/?project=city)
+
+Explore weekday and weekend demand across 2.79 million NYC taxi trips.
+
+<details>
+<summary>Python · pandas · SciPy · Details &amp; preview</summary>
+
+In January 2024, pickups peaked at 6 pm on weekdays and 4 pm on weekends.
+
+<a href="https://mohamedh2005.github.io/MohamedH2005/?project=city"><img src="previews/city.png" width="590" alt="Open City Pulse interactive preview"></a>
+
+</details>
+
+### More work
+
+<sub>These five interactive previews use sample data.</sub>
+
+**University Performance** · [Learning dashboard ↗](https://mohamedh2005.github.io/MohamedH2005/?project=learning) — Compare assessment scores with student activity across courses.
+
+<details>
+<summary>University Performance · Details &amp; preview</summary>
+
+The SQL Server warehouse combines seven Open University datasets. The preview uses fictional courses.
+
+<a href="https://mohamedh2005.github.io/MohamedH2005/?project=learning"><img src="previews/learning.png" width="590" alt="Open University Performance interactive preview"></a>
+
+</details>
+
+**Student Records** · [Access preview ↗](https://mohamedh2005.github.io/MohamedH2005/?project=records) — See how permissions change across five roles.
+
+<details>
+<summary>Student Records · Details &amp; preview</summary>
+
+The original Python portal uses restricted SQL views and encrypted records. The preview illustrates role permissions.
+
+<a href="https://mohamedh2005.github.io/MohamedH2005/?project=records"><img src="previews/records.png" width="590" alt="Open Student Records interactive preview"></a>
+
+</details>
+
+**Library Management** · [Loan calculator ↗](https://mohamedh2005.github.io/MohamedH2005/?project=library) — Track loans and calculate late fees.
+
+<details>
+<summary>Library Management · Details &amp; preview</summary>
+
+The Oracle PL/SQL project tracks loans and overdue fees. The calculator uses an example policy.
+
+<a href="https://mohamedh2005.github.io/MohamedH2005/?project=library"><img src="previews/library.png" width="590" alt="Open Library Management interactive preview"></a>
+
+</details>
+
+[SmartCart](https://github.com/MohamedH2005/Smart-Cart) · [Checkout demo ↗](https://mohamedh2005.github.io/MohamedH2005/?project=smartcart) — Track sales and inventory in Java Swing.
+
+<details>
+<summary>SmartCart · Details &amp; preview</summary>
+
+Record a sample sale to see the inventory balance change.
+
+<a href="https://mohamedh2005.github.io/MohamedH2005/?project=smartcart"><img src="previews/smartcart.png" width="590" alt="Open SmartCart interactive preview"></a>
+
+</details>
+
+[AutoElite](https://github.com/MohamedH2005/AUTO-BL3A2L) · [Payment calculator ↗](https://mohamedh2005.github.io/MohamedH2005/?project=autoelite) — Compare cars and estimate monthly payments.
+
+<details>
+<summary>AutoElite · Details &amp; preview</summary>
+
+Adjust the down payment, term and interest rate to estimate a monthly payment.
+
+<a href="https://mohamedh2005.github.io/MohamedH2005/?project=autoelite"><img src="previews/autoelite.png" width="590" alt="Open AutoElite interactive preview"></a>
+
+</details>
+
+## Training and certificates
+
+- [Internship](certificates/summit.jpg) · Summit Technology Solutions · 2026
+- [HCIA-AI V4.0 course completion](certificates/huawei.png) · Huawei ICT Academy · May 2026
+- [Microsoft Data Engineer track](certificates/depi-data.jpg) · Digital Egypt Pioneers · Jun–Dec 2025
+- [Team Leader appreciation](certificates/depi-lead.jpg) · Digital Egypt Pioneers · Jun–Dec 2025
