@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="182" viewBox="0 0 1200 182" role="img" aria-labelledby="title desc">
+  <title id="title">PixCrawler image pipeline</title>
+  <desc id="desc">Search terms lead to downloads, quality checks and a structured image dataset.</desc>
+  <defs>
+    <linearGradient id="wire" x2="100%" y2="0">
+      <stop stop-color="#53e1cf"/>
+      <stop offset="1" stop-color="#8ba5ff"/>
+    </linearGradient>
+    <g id="arrow" stroke="currentColor" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M-62 0H62m-10 -10 10 10-10 10"/>
+      <circle cx="-66" cy="0" r="4"/>
+    </g>
+  </defs>
+  <rect width="1200" height="182" rx="18" fill="#081321"/>
+  <path stroke="url(#wire)" stroke-width="2" opacity=".55" d="M26 181H1174"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4.5">
+    <g transform="translate(150 66)" stroke="#53e1cf">
+      <circle cx="-6" cy="-5" r="24"/>
+      <path d="m12 13 18 18M-16-10H3m-19 10h10"/>
+    </g>
+    <g transform="translate(450 66)" stroke="#53cfdc">
+      <path d="M0-29v38m-15-13L0 11 15-4M-29 9v13q0 6 6 6h46q6 0 6-6V9"/>
+    </g>
+    <g transform="translate(750 66)" stroke="#67b9ee">
+      <rect x="-27" y="-27" width="54" height="54" rx="11"/>
+      <path d="m-14 0 10 10 19-21"/>
+    </g>
+    <g transform="translate(1050 66)" stroke="#8ba5ff">
+      <path d="M-32-14 0-29l32 15L0 1Zm0 14L0 15 32 0M-32 14 0 29l32-15"/>
+    </g>
+  </g>
+  <use href="#arrow" x="300" y="66" color="#397888"/>
+  <use href="#arrow" x="600" y="66" color="#3b6e91"/>
+  <use href="#arrow" x="900" y="66" color="#466294"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="600" font-size="30" text-anchor="middle" fill="#e7eff9">
+    <text x="150" y="146">Search terms</text>
+    <text x="450" y="146">Download</text>
+    <text x="750" y="146">Quality checks</text>
+    <text x="1050" y="146">Dataset</text>
+  </g>
+</svg>
