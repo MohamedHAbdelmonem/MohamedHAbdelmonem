@@ -20,7 +20,7 @@
 
 ## Selected projects
 
-### [PixCrawler](https://github.com/alaamer12/PixCrawler) · [Dataset planner ↗](https://mohamedh2005.github.io/MohamedH2005/?project=pixcrawler)
+### [PixCrawler](https://github.com/alaamer12/PixCrawler) · [Dataset planner ↗](https://mohamedhabdelmonem.github.io/MohamedHAbdelmonem/?project=pixcrawler)
 
 PixCrawler turns search terms into image datasets. I built the downloader, validation tests and dataset API.
 
@@ -29,13 +29,13 @@ PixCrawler turns search terms into image datasets. I built the downloader, valid
 
 Choose categories, set an image limit and download a JSON plan.
 
-<a href="https://mohamedh2005.github.io/MohamedH2005/?project=pixcrawler"><img src="previews/pixcrawler.png" width="590" alt="Open PixCrawler interactive preview"></a>
+<a href="https://mohamedhabdelmonem.github.io/MohamedHAbdelmonem/?project=pixcrawler"><img src="previews/pixcrawler.png" width="590" alt="Open PixCrawler interactive preview"></a>
 
-[My contributions](https://github.com/alaamer12/PixCrawler/commits/main/?author=MohamedH2005)
+[My contributions](https://github.com/alaamer12/PixCrawler/commits/main/?author=MohamedHAbdelmonem)
 
 </details>
 
-### **Facial expression recognition** · [Model comparison ↗](https://mohamedh2005.github.io/MohamedH2005/?project=fer2013)
+### **Facial expression recognition** · [Model comparison ↗](https://mohamedhabdelmonem.github.io/MohamedHAbdelmonem/?project=fer2013)
 
 Compare eight models on seven expression classes. ImprovedCNN reached 64.26% test accuracy.
 
@@ -44,11 +44,11 @@ Compare eight models on seven expression classes. ImprovedCNN reached 64.26% tes
 
 ImprovedCNN beat VGG16 by 4.16 percentage points with 88% fewer parameters.
 
-<a href="https://mohamedh2005.github.io/MohamedH2005/?project=fer2013"><img src="previews/fer2013.png" width="590" alt="Open Facial expression recognition interactive preview"></a>
+<a href="https://mohamedhabdelmonem.github.io/MohamedHAbdelmonem/?project=fer2013"><img src="previews/fer2013.png" width="590" alt="Open Facial expression recognition interactive preview"></a>
 
 </details>
 
-### [Movie revenue prediction](https://github.com/joe101-cmyk/Regression) · [Experiment results ↗](https://mohamedh2005.github.io/MohamedH2005/?project=movies)
+### [Movie revenue prediction](https://github.com/joe101-cmyk/Regression) · [Experiment results ↗](https://mohamedhabdelmonem.github.io/MohamedHAbdelmonem/?project=movies)
 
 Compare XGBoost results on 3,679 films using post-release data.
 
@@ -57,11 +57,11 @@ Compare XGBoost results on 3,679 films using post-release data.
 
 Adding the release weekday cut mean absolute error by about $175,000 per film. [View notebook](https://github.com/joe101-cmyk/Regression/blob/add-xgboost-notebook/notebooks/Movie_Revenue_Preprocessing_and_XGBoost.ipynb)
 
-<a href="https://mohamedh2005.github.io/MohamedH2005/?project=movies"><img src="previews/movies.png" width="590" alt="Open Movie revenue prediction interactive preview"></a>
+<a href="https://mohamedhabdelmonem.github.io/MohamedHAbdelmonem/?project=movies"><img src="previews/movies.png" width="590" alt="Open Movie revenue prediction interactive preview"></a>
 
 </details>
 
-### **City Pulse** · [Taxi dashboard ↗](https://mohamedh2005.github.io/MohamedH2005/?project=city)
+### **City Pulse** · [Taxi dashboard ↗](https://mohamedhabdelmonem.github.io/MohamedHAbdelmonem/?project=city)
 
 Explore weekday and weekend demand across 2.79 million NYC taxi trips.
 
@@ -70,7 +70,7 @@ Explore weekday and weekend demand across 2.79 million NYC taxi trips.
 
 In January 2024, pickups peaked at 6 pm on weekdays and 4 pm on weekends.
 
-<a href="https://mohamedh2005.github.io/MohamedH2005/?project=city"><img src="previews/city.png" width="590" alt="Open City Pulse interactive preview"></a>
+<a href="https://mohamedhabdelmonem.github.io/MohamedHAbdelmonem/?project=city"><img src="previews/city.png" width="590" alt="Open City Pulse interactive preview"></a>
 
 </details>
 
@@ -78,58 +78,58 @@ In January 2024, pickups peaked at 6 pm on weekdays and 4 pm on weekends.
 
 <sub>These five interactive previews use sample data.</sub>
 
-**University Performance** · [Learning dashboard ↗](https://mohamedh2005.github.io/MohamedH2005/?project=learning) — Compare assessment scores with student activity across courses.
+**University Performance** · [Learning dashboard ↗](https://mohamedhabdelmonem.github.io/MohamedHAbdelmonem/?project=learning) — Compare assessment scores with student activity across courses.
 
 <details>
 <summary>University Performance · Details &amp; preview</summary>
 
 The SQL Server warehouse combines seven Open University datasets. The preview uses fictional courses.
 
-<a href="https://mohamedh2005.github.io/MohamedH2005/?project=learning"><img src="previews/learning.png" width="590" alt="Open University Performance interactive preview"></a>
+<a href="https://mohamedhabdelmonem.github.io/MohamedHAbdelmonem/?project=learning"><img src="previews/learning.png" width="590" alt="Open University Performance interactive preview"></a>
 
 </details>
 
-**Student Records** · [Access preview ↗](https://mohamedh2005.github.io/MohamedH2005/?project=records) — See how permissions change across five roles.
+**Student Records** · [Access preview ↗](https://mohamedhabdelmonem.github.io/MohamedHAbdelmonem/?project=records) — See how permissions change across five roles.
 
 <details>
 <summary>Student Records · Details &amp; preview</summary>
 
 The original Python portal uses restricted SQL views and encrypted records. The preview illustrates role permissions.
 
-<a href="https://mohamedh2005.github.io/MohamedH2005/?project=records"><img src="previews/records.png" width="590" alt="Open Student Records interactive preview"></a>
+<a href="https://mohamedhabdelmonem.github.io/MohamedHAbdelmonem/?project=records"><img src="previews/records.png" width="590" alt="Open Student Records interactive preview"></a>
 
 </details>
 
-**Library Management** · [Loan calculator ↗](https://mohamedh2005.github.io/MohamedH2005/?project=library) — Track loans and calculate late fees.
+**Library Management** · [Loan calculator ↗](https://mohamedhabdelmonem.github.io/MohamedHAbdelmonem/?project=library) — Track loans and calculate late fees.
 
 <details>
 <summary>Library Management · Details &amp; preview</summary>
 
 The Oracle PL/SQL project tracks loans and overdue fees. The calculator uses an example policy.
 
-<a href="https://mohamedh2005.github.io/MohamedH2005/?project=library"><img src="previews/library.png" width="590" alt="Open Library Management interactive preview"></a>
+<a href="https://mohamedhabdelmonem.github.io/MohamedHAbdelmonem/?project=library"><img src="previews/library.png" width="590" alt="Open Library Management interactive preview"></a>
 
 </details>
 
-[SmartCart](https://github.com/MohamedH2005/Smart-Cart) · [Checkout demo ↗](https://mohamedh2005.github.io/MohamedH2005/?project=smartcart) — Track sales and inventory in Java Swing.
+[SmartCart](https://github.com/MohamedHAbdelmonem/Smart-Cart) · [Checkout demo ↗](https://mohamedhabdelmonem.github.io/MohamedHAbdelmonem/?project=smartcart) — Track sales and inventory in Java Swing.
 
 <details>
 <summary>SmartCart · Details &amp; preview</summary>
 
 Record a sample sale to see the inventory balance change.
 
-<a href="https://mohamedh2005.github.io/MohamedH2005/?project=smartcart"><img src="previews/smartcart.png" width="590" alt="Open SmartCart interactive preview"></a>
+<a href="https://mohamedhabdelmonem.github.io/MohamedHAbdelmonem/?project=smartcart"><img src="previews/smartcart.png" width="590" alt="Open SmartCart interactive preview"></a>
 
 </details>
 
-[AutoElite](https://github.com/MohamedH2005/AUTO-BL3A2L) · [Payment calculator ↗](https://mohamedh2005.github.io/MohamedH2005/?project=autoelite) — Compare cars and estimate monthly payments.
+[AutoElite](https://github.com/MohamedHAbdelmonem/AUTO-BL3A2L) · [Payment calculator ↗](https://mohamedhabdelmonem.github.io/MohamedHAbdelmonem/?project=autoelite) — Compare cars and estimate monthly payments.
 
 <details>
 <summary>AutoElite · Details &amp; preview</summary>
 
 Adjust the down payment, term and interest rate to estimate a monthly payment.
 
-<a href="https://mohamedh2005.github.io/MohamedH2005/?project=autoelite"><img src="previews/autoelite.png" width="590" alt="Open AutoElite interactive preview"></a>
+<a href="https://mohamedhabdelmonem.github.io/MohamedHAbdelmonem/?project=autoelite"><img src="previews/autoelite.png" width="590" alt="Open AutoElite interactive preview"></a>
 
 </details>
 

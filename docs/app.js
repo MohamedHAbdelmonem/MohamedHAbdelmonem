@@ -60,7 +60,7 @@ const projects=[
     "SmartCart",
     "Manage stock and sales in a Java Swing application.",
     "Checkout demo",
-    "https://github.com/MohamedH2005/Smart-Cart",
+    "https://github.com/MohamedHAbdelmonem/Smart-Cart",
     "Repository"
   ],
   [
@@ -68,7 +68,7 @@ const projects=[
     "AutoElite",
     "Compare cars and estimate monthly payments.",
     "Payment calculator",
-    "https://github.com/MohamedH2005/AUTO-BL3A2L",
+    "https://github.com/MohamedHAbdelmonem/AUTO-BL3A2L",
     "Repository"
   ]
 ]
