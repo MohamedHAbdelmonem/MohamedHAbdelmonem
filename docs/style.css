@@ -1,0 +1,24 @@
+*{box-sizing:border-box}
+:root{color-scheme:dark;--mint:#63e6ce;--muted:#aec0d5;--line:#29394d;--blue:#9eaafa}
+body{margin:auto;padding:0 5vw 25px;max-width:1080px;color:#f1f6fb;background:#0a101a;font:16px/1.55 'Segoe UI',Arial,sans-serif}
+header,footer,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+header{padding:22px 0;border-bottom:1px solid var(--line);margin-bottom:36px}header a{font-size:19px;color:white;font-weight:650}header b{color:var(--mint);margin-right:4px}
+a{color:var(--mint);text-decoration:none}a:hover{text-decoration:underline}
+h1{font-size:clamp(28px,4vw,43px);line-height:1.14;letter-spacing:-.035em;margin:10px 0}
+small{font:600 13px/1.4 Consolas,monospace;letter-spacing:1.6px;text-transform:uppercase;color:var(--mint)}
+p{margin:10px 0 25px;color:var(--muted)}
+section{background:#101b2b;border-radius:18px;border:1px solid var(--line);padding:clamp(16px,3vw,30px)}
+#controls,.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(165px,100%),1fr));gap:18px}
+#output{margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
+label,.muted{font-size:14px;color:var(--muted);min-width:0}
+input,select,button,.button{display:block;width:100%;padding:11px 12px;border:1px solid #394e66;font:16px 'Segoe UI',sans-serif;color:#fff;border-radius:9px;background:#0b1320;margin-top:7px}
+select,button{cursor:pointer}header select{width:min(43vw,270px);margin:0;font-size:14px;text-overflow:ellipsis}
+button{font-weight:650;background:var(--mint);color:#09242a;width:fit-content;padding:12px 22px;margin-top:20px}
+strong{display:block;font-size:clamp(21px,3vw,31px);font-weight:620;color:var(--mint);letter-spacing:-.03em;overflow-wrap:anywhere}
+.meter{height:10px;border-radius:5px;background:#253449;margin:6px 0 15px;overflow:hidden}
+.meter i{display:block;background:var(--blue);height:100%;border-radius:4px}
+.grid{margin-bottom:18px}.row{font-size:15px;overflow-wrap:anywhere}.row b{white-space:nowrap;font-variant-numeric:tabular-nums}
+#note,footer{font-size:14px;margin-top:16px}footer{padding-top:16px;border-top:1px solid var(--line)}
+.sr{position:absolute;clip:rect(0,0,0,0);height:1px;width:1px;overflow:hidden}
+:focus-visible{outline:3px solid var(--mint);outline-offset:2px}
+@media(max-width:520px){header{margin-bottom:24px}#controls{gap:9px}.row{font-size:14px}.grid{grid-template-columns:1fr 1fr;gap:9px}}
