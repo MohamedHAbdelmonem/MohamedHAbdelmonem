@@ -11,7 +11,7 @@
 
 | Area | Tools & technologies |
 | --- | --- |
-| **Data science & ML** | `Python` `pandas` `NumPy` `SciPy` `scikit-learn` `XGBoost` |
+| **Data science & ML** | `Python` `pandas` `NumPy` `SciPy` `scikit-learn` |
 | **Computer vision** | `TensorFlow` `Keras` `FastAPI` |
 | **Analytics & BI** | `Jupyter` `Power BI` `SSIS` |
 | **Databases** | `SQL Server` `Oracle` `PL/SQL` `Supabase` |
