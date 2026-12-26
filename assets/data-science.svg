@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1240" height="388" viewBox="0 0 1240 388" role="img" aria-labelledby="title desc">
-  <title id="title">Moneam · Data Science</title>
-  <desc id="desc">Machine learning and computer vision. A flowing loop drawn with overlaid ellipses.</desc>
+  <title id="title">Data Science · Moneam</title>
+  <desc id="desc">Python, SQL and statistics. A flowing loop drawn with overlaid ellipses.</desc>
   <style>
     text { font-family: Inter, "Segoe UI", Arial, sans-serif; fill: #f5f8ff; }
     .mono { font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
@@ -186,8 +186,8 @@
     <g transform="translate(87 90)" stroke="#61efd5" stroke-width="5.6">
       <path class="star" d="M-17 0H17M0-17V17M-12-12L12 12M-12 12 12-12"/>
     </g>
-    <text x="122" y="100" class="mono mint" style="font-size:30px;font-weight:600;letter-spacing:5px">DATA SCIENCE</text>
-    <text x="59" y="236" style="font-size:142px;font-weight:750;letter-spacing:-6px">Moneam<tspan class="mint">.</tspan></text>
-    <text x="71" y="308" class="muted" style="font-size:32px;letter-spacing:.15px">Machine learning<tspan class="mint">  ·  </tspan>Computer vision</text>
+    <text x="122" y="100" class="mono mint" style="font-size:38px;font-weight:600;letter-spacing:2px">Moneam</text>
+    <text x="61" y="230" style="font-size:103px;font-weight:750;letter-spacing:-4.6px">Data Science<tspan class="mint">.</tspan></text>
+    <text x="71" y="308" class="muted" style="font-size:32px;letter-spacing:.15px">Python<tspan class="mint"> · </tspan>SQL<tspan class="mint"> · </tspan>Statistics</text>
   </g>
 </svg>
